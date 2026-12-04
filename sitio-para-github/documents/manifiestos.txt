@@ -1,0 +1,16 @@
+EL CANTO DEL LOTO Y LA CIGARRA — Índice de manifiestos SHA-256
+Verificación (desde la carpeta del proyecto): grep -v '^#' MANIFIESTO | sha256sum -c
+
+1b6124f1eeafa342faa7f932f06dc3b7f0c12ee5e56961d59e0cfd08c14931aa  | Fase 9 | `phase09/PHASE_09_MANIFEST.txt  (--- | --- | ---)
+95f869b4277b91a0ddc6ac634fcd3d83b157370c9e40c1f085aabe06cb38255b  phase11/PHASE_11_MANIFEST.txt  (Fase 11)
+5dee18422859fc3bf7d897502a969281800e284f1d47656fd24814dbea32a7ee  phase12/PHASE_12_MANIFEST.txt  (Fase 12)
+32620a3bec4041e680737373f760a1d15f69741a4481f86f7b99b797151d7323  phase13/PHASE_13_MORSE_SPECIFIC_MANIFEST.txt  (Fase 13 (Morse))
+7ee4737083f52dcf3d2dcbbad722ae5418b91e8afd6bbca5a0624b5e207ffd72  phase14/PHASE_14_MANIFEST.txt  (Fase 14)
+008c01fcad1aa19cb7f77383c2ae4f803af1ce3bb50f29a4203fc83f3ce99fa2  phase15/PHASE_15_MANIFEST.txt  (Fase 15)
+d2594279b9539e0234d039a34ba91a78ea0f3d913cfb03c66c7bb207ca42a592  phase16/PHASE_16_MANIFEST.txt  (Fase 16)
+e8e2a1762920e46deb8d6dca9a96a00750c61edb24ff17f68a2081e380fd4908  phase17/PHASE_17_MANIFEST.txt  (Fase 17)
+fffd10d23efc05629e21be7ca08ccfc01d7ffb6c48458f09983aa53e2219aa25  phase18b/PHASE_18B_MANIFEST.txt  (Fase 18-B)
+695ef51ee6aa472e32a33ef320ad48fc734741263431ae03959651c79e662a6f  editorial/EDITORIAL_AMENDMENT_01.json  (Enmienda editorial 01)
+89040dbbc7882087ff8dbbc5c137cdc16dbc63025d68371f32dbc20b28fc02bb  synthesis/AUTHOR_MORSE_v1.json  (Morse artístico del autor)
+d868bc4bbf9ed70c439461b54297b593c3d27681c25f3e7f4a87dd916445f6aa  cigarra.mp4  (Archivo REC-1 recibido)
+c008dde545e659cdfde6a98dd2e19593f09fe5d0e47497171db69ab9e8cfba02  adjunto 14ddc3b3  (Manuscrito maestro v1.0)

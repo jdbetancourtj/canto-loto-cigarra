@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# SITEMAP_PLACEHOLDER: añadir "Sitemap: https://DOMINIO-DEFINITIVO/sitemap.xml" al publicar.

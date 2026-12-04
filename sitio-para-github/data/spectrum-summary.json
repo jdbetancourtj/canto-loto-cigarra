@@ -1,0 +1,15 @@
+{
+ "placeholder": "SPECTRUM_DATA_PLACEHOLDER",
+ "note": "El espectro completo no se publica todavía. El sitio muestra solo los valores resumidos registrados en la Fase 3/15.",
+ "f_peak_hz": 11003.9,
+ "band_minus20db_hz": {
+  "A": [
+   5378.9,
+   15000.0
+  ],
+  "B": [
+   5460.9,
+   15000.0
+  ]
+ }
+}
